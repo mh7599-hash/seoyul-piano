@@ -1,0 +1,20 @@
+{
+  "name": "문서율의 피아노 교실",
+  "short_name": "피아노 교실",
+  "description": "문서율의 피아노 교실 · SEOYUL'S PIANO STUDIO (완전 오프라인)",
+  "lang": "ko",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#ffe6f0",
+  "theme_color": "#d9789a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1MTIgNTEyJz48cmVjdCB3aWR0aD0nNTEyJyBoZWlnaHQ9JzUxMicgcng9JzExMCcgZmlsbD0nI2ZmZTZmMCcvPjxjaXJjbGUgY3g9JzI1NicgY3k9JzE3MCcgcj0nOTYnIGZpbGw9JyNmNmIzYzgnIHN0cm9rZT0nI2Q5Nzg5YScgc3Ryb2tlLXdpZHRoPScxNCcvPjx0ZXh0IHg9JzI1NicgeT0nMTk2JyBmb250LXNpemU9Jzg2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZmlsbD0nIzdkNGM2Myc+7JyoPC90ZXh0PjxyZWN0IHg9Jzg0JyB5PSczMDAnIHdpZHRoPSczNDQnIGhlaWdodD0nMTQwJyByeD0nMjgnIGZpbGw9JyNkOTc4OWEnLz48cmVjdCB4PScxMDgnIHk9JzMxOCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzEwNCcgcng9JzgnIGZpbGw9JyNmZmZkZjknLz48cmVjdCB4PScxNjYnIHk9JzMxOCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzEwNCcgcng9JzgnIGZpbGw9JyNmZmZkZjknLz48cmVjdCB4PScyMjQnIHk9JzMxOCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzEwNCcgcng9JzgnIGZpbGw9JyNmZmZkZjknLz48cmVjdCB4PScyODInIHk9JzMxOCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzEwNCcgcng9JzgnIGZpbGw9JyNmZmZkZjknLz48cmVjdCB4PSczNDAnIHk9JzMxOCcgd2lkdGg9JzQ0JyBoZWlnaHQ9JzEwNCcgcng9JzgnIGZpbGw9JyNmZmZkZjknLz48dGV4dCB4PScyNTYnIHk9JzQ4MCcgZm9udC1zaXplPSc0MicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtd2VpZ2h0PSdib2xkJyBmaWxsPScjN2Q0YzYzJz7tlLzslYTrhbgg6rWQ7IukPC90ZXh0Pjwvc3ZnPg==",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
